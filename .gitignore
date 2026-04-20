@@ -1,0 +1,57 @@
+# ──────────────────────────────────────────────
+# Dados sensíveis — NUNCA subir ao repositório
+# ──────────────────────────────────────────────
+
+# Planilhas de entrada (contêm dados de clientes)
+valores/
+
+# Planilhas de resultado geradas
+resultado/
+
+# ──────────────────────────────────────────────
+# Python
+# ──────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+ENV/
+
+# ──────────────────────────────────────────────
+# IDEs e editores
+# ──────────────────────────────────────────────
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ──────────────────────────────────────────────
+# Windows
+# ──────────────────────────────────────────────
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Arquivos temporários do Excel
+~$*.xlsx
+~$*.xls
+
+# ──────────────────────────────────────────────
+# Logs e temporários
+# ──────────────────────────────────────────────
+*.log
+*.tmp
+.DS_Store
