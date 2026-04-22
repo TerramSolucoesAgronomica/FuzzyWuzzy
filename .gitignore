@@ -2,11 +2,8 @@
 # Dados sensíveis — NUNCA subir ao repositório
 # ──────────────────────────────────────────────
 
-# Planilhas de entrada (contêm dados de clientes)
-valores/
-
-# Planilhas de resultado geradas
-resultado/
+# Planilhas de resultado geradas (nao versionar os xlsx, apenas o .gitkeep)
+resultado/*.xlsx
 
 # ──────────────────────────────────────────────
 # Python
